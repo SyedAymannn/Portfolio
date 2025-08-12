@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Syed Ayman- UI/UX Designer</title>
+
+    <!-- Third Party Plugins -->
+    <link rel="stylesheet" type="text/css" href="css/vendor.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Roboto:wght@400;700;900&family=Six+Caps&display=swap" rel="stylesheet">
+    <!-- custom style -->
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+  <body data-bs-theme="dark">
+    
+    <div class="nav nav-overlay">
+      <div class="nav__content">
+        <ul class="nav__list">
+          <li class="nav__list-item active-nav"><a href="index.html" class="hover-target">Home</a></li>
+          <li class="nav__list-item"><a href="styles.html" class="hover-target">Styles</a></li>
+          <li class="nav__list-item"><a href="blog.html" class="hover-target">Blog</a></li>
+          <li class="nav__list-item"><a href="single-post.html" class="hover-target">Single Post</a></li>
+          <li class="nav__list-item"><a href="portfolio-masonry.html" class="hover-target">Portfolio</a></li>
+          <li class="nav__list-item"><a href="single-portfolio.html" class="hover-target">Single Portfolio</a></li>
+          <li class="nav__list-item"><a href="contact.html" class="hover-target">Contact me</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <nav id="navbar" class="position-absolute">
+			<input id="menu-toggle" type="checkbox" />
+			<label class="menu-btn" for="menu-toggle">
+			<span></span>
+			</label>
+		</nav>
+
+    <div class="container-fluid p-0">
+      <div class="row g-0">
+        <!-- Sidebar -->
+        <div class="col-lg-3 position-fixed z-1 h-100" data-aos="slide-right" data-aos-delay="200">
+          <div class="sidebar p-4 p-lg-5 vh-100 d-flex flex-column position-relative">
+            <a href="index.html" class="logo mb-0 text-decoration-none">Ayman.</a>
+            <p class="bio mt-4 d-none d-lg-block" style="max-width: 200px;">
+              Over the past years, i've been working with Nikah.com as a backend developer which includes AWS, and I found my work to be interesting
+            </p>            
+            <div class="social-icons mt-auto mb-4 d-none d-lg-flex flex-column">
+              <a href="https://www.instagram.com/iam.syedayman" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/syed-ayman-4347651a7" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            
+            <div class="personal-info d-none d-lg-flex">
+              <p class="job-title mb-2">Designer / Editor</p>
+              <p class="location">Chennai, India</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-9 offset-lg-3">
+          <div class="row">
+            
+            <!-- Main Content / data-aos="fade-up" --> 
+            <div id="intro" class="col-lg-8 position-relative d-flex flex-column align-items-center"> 
+              <div class="pt-4 pt-lg-5 px-4 px-lg-5 w-100 mt-5">
+                
+                <!--  slide-clip slide-in -->
+                <div class="swiper banner-slider slide-in mt-5 mt-lg-0 ">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <div class="banner-content d-flex flex-column">
+                        <span class="introduction mb-3 d-block">INTRODUCTION</span>
+                        <h2 class="name mb-4 txt-fx slide-up">Syed Ayman</h2>
+                        <p class="description mb-4">
+                          Young adult with passionate dreams
+                        </p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="banner-content d-flex flex-column">
+                        <span class="introduction mb-3 d-block">Web Designer / Developer</span>
+                        <h2 class="name mb-4 txt-fx slide-up">Designer</h2>
+                        <p class="description mb-4">
+                            Creative UI/UX illustrations
+                        </p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="banner-content d-flex flex-column">
+                        <span class="introduction mb-3 d-block">Photoshop</span>
+                        <h2 class="name mb-4 txt-fx slide-up">Professional Photo editor</h2>
+                        <p class="description mb-4">
+                          Expert in color grading and illustrations.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="banner-content d-flex flex-column">
+                        <span class="introduction mb-3 d-block">Smooth Communication</span>
+                        <h2 class="name mb-4 txt-fx slide-up">COLLABORATIVE & CLEAR</h2>
+                        <p class="description mb-4">
+                          Results which match your expectations.
+                        </p>
+                      </div>
+                    </div>
+                    
+                  </div>
+                </div>
+                
+              </div>
+              
+              <nav class="section-nav swiper banner-nav-slider pt-3 pt-lg-4 px-4 px-lg-5 w-100" data-aos="fade-up" data-aos-delay="600" data-aos-anchor-placement="top-bottom">
+                <ul class="swiper-wrapper">
+                  <li class="swiper-slide"><span>01</span> INTRO</li>
+                  <li class="swiper-slide"><span>02</span> EXPERIENCE</li>
+                  <li class="swiper-slide"><span>03</span> EXPERTISE</li>
+                  <li class="swiper-slide"><span>04</span> WHY ME?</li>
+                </ul>
+              </nav>
+              <div class="swiper image-slider" data-aos="fade-up" data-aos-delay="1000" >
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img
+                        class="hero-image position-absolute top-0 end-0 img-fluid mb-5 opacity-25 vh-100"
+                        src="images/banner-image-2.jpg"
+                        alt="Kitchen interior"
+                      >
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                        class="hero-image position-absolute top-0 end-0 img-fluid mb-5 opacity-25 vh-100"
+                        src="images/banner-image-1.jpg"
+                        alt="Kitchen interior"
+                      >
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                        class="hero-image position-absolute top-0 end-0 img-fluid mb-5 opacity-25 vh-100"
+                        src="images/banner-image-3.jpg"
+                        alt="Kitchen interior"
+                      >
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                        class="hero-image position-absolute top-0 end-0 img-fluid mb-5 opacity-25 vh-100"
+                        src="images/banner-image-4.jpg"
+                        alt="Kitchen interior"
+                      >
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Skills Section -->
+            <div class="col-lg-4">
+              <div class="p-4 p-lg-5 vh-100">
+                <div class="skill" data-aos="fade-up" data-aos-delay="200">
+                  <span class="skill-number d-block">01</span>
+                  <h3>Designer</h3>
+                  <p>Professional photo editor.</p>
+                </div>
+                
+                <div class="skill" data-aos="fade-up" data-aos-delay="400">
+                  <span class="skill-number d-block">02</span>
+                  <h3>Illustration</h3>
+                  <p>Learning Adobe illustrations.</p>
+                </div>
+                
+                <div class="skill" data-aos="fade-up" data-aos-delay="600">
+                  <span class="skill-number d-block">03</span>
+                  <h3>UI/UX design</h3>
+                  <p>Expertise in Figma.</p>
+                </div>
+                
+                <!-- Mobile-only content -->
+                <div class="d-lg-none mt-5">
+                  <hr class="sidebar-divider">
+                  <p class="job-title mb-2">Designer</p>
+                  <p class="location mb-4">Chennai, Tamil Nadu</p>
+                  <a href="#" class="cta-button d-block text-center">VIEW ALL WORKS</a>
+                </div>
+              </div>
+            </div>
+            
+            <!-- CTA Button (Desktop) -->
+            <div class="col-lg-3 d-none d-lg-block position-fixed bottom-0 end-0 p-0" style="z-index: 8;">
+              <!-- <a href="#" class="cta-button d-block">VIEW ALL WORKS</a> -->
+              <button class="btn-special w-100" data-aos="fade-up" data-aos-delay="800" data-aos-anchor-placement="top-bottom">
+                  <span class="text-container">
+                      <span class="original-text">HIRE ME</span>
+                      <span class="hover-text">HIRE ME</span>
+                  </span>
+              </button>
+            </div>
+
+            <section id="about" class="pt-4 pt-lg-5 px-4 px-lg-5 my-5 py-5">
+            <div class="row d-flex flex-wrap" data-aos="fade-up">
+              <div class="col-lg-6 pb-5">
+                <span class="introduction mb-3 d-block">BIODATA</span>
+                <h2 class="name mb-4 txt-fx slide-up text-uppercase">Education</h2>
+                <div class="data-info py-3" data-aos="fade-up">
+                  <span class="meta-date">2019-2025</span>
+                  <h3 class="info-title">High school with Commerce</h3>
+                  <p>Unity Public School</p>
+                </div>
+                <div class="data-info" data-aos="fade-up" data-aos-delay="100">
+                  <span class="meta-date">2026-2030</span>
+                  <h3 class="info-title">B.Tech with AI</h3>
+                  <p>Not yet decided</p>
+                </div>
+              </div>
+              <div class="col-lg-6 pb-5">
+                <h2 class="name mb-4 txt-fx slide-up text-uppercase">Experiences</h2>
+                <div class="data-info py-3" data-aos="fade-up" data-aos-delay="200">
+                  <span class="meta-date">2019-2022</span>
+                  <h3 class="info-title">Nikah.com</h3>
+                  <p>Back-end developer alongside Editing</p>
+                </div>
+                <div class="data-info" data-aos="fade-up" data-aos-delay="300">
+                  <span class="meta-date">2013 - present</span>
+                  <h3 class="info-title">Deen.Co</h3>
+                  <p>Co-founder and CEO.</p>
+                </div>
+              </div>
+            </div>
+            <div class="row d-flex flex-wrap" data-aos="fade-up">
+              <div class="col-lg-6 pb-5">
+                <h2 class="name mb-4 txt-fx slide-up text-uppercase">Interests</h2>
+                <div class="data-info py-3" data-aos="fade-up">
+                  <h3 class="info-title">Badminton</h3>
+                  <p>State-level</p>
+                </div>
+                <div class="data-info" data-aos="fade-up" data-aos-delay="100">
+                  <h3 class="info-title">Coding</h3>
+                  <p>Learning new things by developing.</p>
+                </div>
+              </div>
+              <div class="col-lg-6 pb-5">
+                <h2 class="name mb-4 txt-fx slide-up text-uppercase">References</h2>
+                <div class="data-info py-3" data-aos="fade-up" data-aos-delay="200">
+                  <span class="meta-date">2019-2022</span>
+                  <h3 class="info-title">Syed Peer</h3>
+                  <p>Founder and CEO of Nikah.com</p>
+                </div>
+                <div class="data-info" data-aos="fade-up" data-aos-delay="300">
+                  <span class="meta-date">2024-Present</span>
+                  <h3 class="info-title">Afrah Syed</h3>
+                  <p>Co-founder of Deen.Co</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="experience" class="pt-4 pt-lg-5 px-4 px-lg-5 my-5 py-5">
+            <div class="row mb-5">
+              <div class="col-lg-6" data-aos="fade-up">
+                <span class="introduction mb-3 d-block">introduction</span>
+                <h2 class="name mb-4 txt-fx slide-up text-uppercase">Experienced Creative mind</h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-lg-6">
+                <div class="info-element py-4" data-aos="fade-up">
+                  <table class="table">
+                    <tbody>
+                      <tr>
+                        <th>Age</th>
+                        <td>18</td>
+                      </tr>
+                      <tr>
+                        <th>Residence</th>
+                        <td>India</td>
+                      </tr>
+                      <tr>
+                        <th>Address</th>
+                        <td>ECR, Chennai</td>
+                      </tr>
+                      <tr>
+                        <th>E-mail</th>
+                        <td><a href="#">syedaymanoffl@gmail.com</a></td>
+                      </tr>
+                      <tr class="no-border-bottom">
+                        <th>Phone</th>
+                        <td>+91 8925525084</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="skill-chart py-4" data-aos="fade-up">
+                  <ul class="skill-chart-list list-unstyled">
+                    <li>
+                      <div class="chart-header d-flex justify-content-between">
+                        <span class="skill-title">Adobe Photoshop</span>
+                        <span class="percentage">90%</span>
+                      </div>
+                      <div class="chart-border">
+                        <div class="chart-percentage ninety-percent"></div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="chart-header d-flex justify-content-between">
+                        <span class="skill-title">Adobe Illustrator</span>
+                        <span class="percentage">75%</span>
+                      </div>
+                      <div class="chart-border">
+                        <div class="chart-percentage ninety-percent"></div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="chart-header d-flex justify-content-between">
+                        <span class="skill-title">Figma</span>
+                        <span class="percentage">80%</span>
+                      </div>
+                      <div class="chart-border">
+                        <div class="chart-percentage eighty-percent"></div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="chart-header d-flex justify-content-between">
+                        <span class="skill-title">Adobe After Effect</span>
+                        <span class="percentage">70%</span>
+                      </div>
+                      <div class="chart-border">
+                        <div class="chart-percentage seventy-percent"></div>
+                      </div>
+                    </li>
+                    <li>
+                      <div class="chart-header d-flex justify-content-between">
+                        <span class="skill-title">Photography</span>
+                        <span class="percentage">95%</span>
+                      </div>
+                      <div class="chart-border">
+                        <div class="chart-percentage ninety-five-percent"></div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          
+
+          <section id="contact" class="pt-4 pt-lg-5 px-4 px-lg-5 my-5 py-5">
+            <div class="container">
+              <div class="row mb-5">
+                <div class="col-lg-6" data-aos="fade-up">
+                  <span class="introduction mb-3 d-block">Personal Info</span>
+                  <h2 class="name mb-4 txt-fx slide-up text-uppercase">Contact Me</h2>
+                  <p>Let's Connect!.</p>
+                </div>
+              </div>
+
+                <div class="col-lg-5">
+                  <div class="right-content" data-aos="fade-up">
+
+                    <div class="element-header align-right">
+                      <h3>Feel free to send me a message or any word of appreciation.</h3>
+                    </div>
+
+                    <div class="contact-form py-4">
+                      <form id="form" class="form-group">
+                        <div class="pb-2"><input type="text" name="name" placeholder="Your Full Name"
+                            class="form-control">
+                        </div>
+                        <div class="pb-2"><input type="text" name="address" placeholder="Your Email Address"
+                            class="form-control"></div>
+                        <div class="pb-2"><textarea placeholder="Your Message" rows="6" class="form-control"></textarea>
+                        </div>
+                        <button type="submit" name="submit" class="btn btn-dark w-100 btn-rounded">Submit</button>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </section>
+          
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-1.11.0.min.js"></script>
+    <script src="js/plugins.js"></script>
+    <script src="js/script.js"></script>
+
+  </body>
+</html>
